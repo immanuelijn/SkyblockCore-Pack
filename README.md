@@ -2,9 +2,11 @@
 
 The resource pack of SkyblockCore: 3D relics, minions, green sky island menus, and icons for the scoreboard and chat.
 
-**[Download the newest pack](https://raw.githubusercontent.com/immanuelijn/SkyblockCore-Pack/main/969a539601bbdfe42f1c772b4a15c0a2e88d4540.zip)** (Minecraft Java 1.21.11 and newer)
+**[Download the newest pack](https://raw.githubusercontent.com/immanuelijn/SkyblockCore-Pack/main/9eae32e1bf708f75eb1c652ab178624623bd40fb.zip)** (Minecraft Java 1.21.11 and newer)
 
 SkyblockCore sends it to players by itself and makes it mandatory, there is nothing to set up.
+
+The smaller zips are lighter copies for players who turn on Performance Mode in `/settings`.
 
 ## Use your own version
 
